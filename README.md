@@ -1,6 +1,6 @@
 Artificial Intelligence Lab Programs
 
-This repository contains all **10 Artificial Intelligence (AI) Lab Programs**, along with the Certificate of the Certification Course and the Lab Record/Report in both DOCX and PDF formats.
+This repository contains all **10 Artificial Intelligence (AI) Lab Programs**, along with the Certificate of the Certification Course and the Lab Record/Report in both PDF format.
 
 List of Lab Programs
 
@@ -41,7 +41,6 @@ Additional Documents
 This repository also includes:
 
 - Certificate of the Certification Course.
-- Lab Record/Report in DOCX format.
 - Lab Record/Report in PDF format.
 
 ---
